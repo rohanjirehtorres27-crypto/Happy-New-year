@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year!</title>
+    <link rel="stylesheet" href="newyear.css">
+</head>
+<body class="body">
+    <div class ="password">
+        <h1 class="title">Welcome Jez</h1>
+        <h3 class="title">Just For You Bebe</h3>
+        <input id="password" type="text" placeholder="Name">
+        <button id="enter">Enter </button>
+    </div>
+
+    <script>
+        document.getElementById("enter").addEventListener("click", function() {
+            var passwordInput = document.getElementById("password").value;
+            if (passwordInput === "Jezka") {
+                window.location.href = "home.html";
+            } else if (passwordInput === "jezka"){
+                window.location.href = "home.html";
+            }else {
+                alert("Name lang bebe");
+            }
+        });
+    </script>
+</body>
+</html>

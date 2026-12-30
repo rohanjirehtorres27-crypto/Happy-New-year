@@ -1,0 +1,239 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    margin: 0;
+}
+
+.container{
+    background-color: whitesmoke;
+    display: flex;
+    justify-content:center;
+    position:fixed;
+    z-index: 2;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top:10px;
+    border-radius:29px;
+    background:rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+   nav {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+}
+
+nav li{
+    display: relative;
+    list-style:none;
+    color: white;
+    float: left;
+    margin: 0px;
+    padding: 14px;
+}
+
+li a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.1rem;
+    font-family: serif;
+    transition: 0.3s ease;
+}
+
+li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 10px;
+    border-radius: 20px;
+}
+
+/* Home page */
+.intro {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;  
+    min-height: 100vh;
+    padding-top: 110px;
+    position: relative;
+    z-index: 1;
+}
+ h1{
+    font-size: clamp(1.5rem, 4.5vw, 4rem);
+    line-height: 1.08;
+    font-family: "Edu NSW ACT Hand Pre", cursive;
+    margin-top: -13rem;
+    font-weight: 500;
+ }
+
+ .parag{
+    font-size: clamp(3rem, 2vw, 1.375rem);
+    line-height: 1.15;
+    font-family: "Caveat", cursive;
+    font-weight: 650;
+    margin-top: 1rem;
+    text-align:center;
+    max-width: 800px;
+    color: #4d2348;
+ }
+
+ #p1{
+  margin-top: 3rem;
+
+ }
+
+ #p2{
+    margin-top:2rem;
+    max-width: 550px;
+
+ }
+
+ #p3{
+    margin-top:3rem;
+
+ }
+
+ #p4{
+  margin-top: 3rem;
+  font-family: "Edu NSW ACT Hand Pre", cursive;
+  font-weight: 700;
+  font-size: clamp(2rem, 2vw, 1.375rem);
+ }
+
+ .tag {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 1rem 2rem;
+    border-radius: 45px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+
+}
+
+.tag h1 {
+    margin-top: 0;
+    color: #4d2348;
+}
+
+
+.floating-container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.floating {
+  position: absolute;
+  bottom: -60px;
+  animation-name: float-up;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+.heart {
+  color: #e75480;
+  line-height: 1;
+}
+
+.snoopy {
+  height: auto;
+  object-fit: contain;
+}
+
+@keyframes float-up {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  10%,
+  90% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+
+/* Gallery */
+.gallerygrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(251px, 1fr));
+  gap: 1rem;
+  margin-top: 5rem;
+  margin-left: 6.3rem;
+  margin-right: 6.3rem;
+}
+
+.gallerygrid img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.8);
+  border-radius: 21px;
+  box-shadow: 0 6px 16px rgba(100, 20, 70, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.gallerygrid img:hover {
+  transform: scale(1.6);
+  box-shadow: 0 8px 24px rgba(100, 20, 70, 0.2);
+}
+
+#portrait {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+#portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border: 3px solid rgba(255, 255, 255, 0.8);
+  border-radius: 21px;
+   transition: transform 0.3s ease;
+}
+
+#portrait img:hover{
+  transform: scale(1.3);
+  box-shadow: 0 8px 24px rgba(100, 20, 70, 0.2);
+}
+/* Message page */
+
+.letter{
+  background: rgba(255, 255, 255, 0.7);
+  padding: 1rem 2rem;
+  border-radius: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  width: 100%;
+  max-width: 700px;
+  min-height: 500px;
+}
+
+#A{
+  margin-top:4rem;
+  margin-bottom: 2rem;
+  color: #4d2348;
+  font-size: clamp(2rem, 2vw, 1.375rem);
+}
+
+.message{
+  text-align: justify;
+  font-size: clamp(1.45rem, 1vw, 1.35rem);
+  font-family: "Outfit", sans-serif;
+  font-weight: 550;
+  color: #4d2348;
+}
